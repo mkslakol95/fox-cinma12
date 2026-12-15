@@ -1,0 +1,2 @@
+# Build the APK
+Upload the contents of this archive to the root of a GitHub repository (including the hidden .github directory). Alternatively use Git locally. Enable Actions if necessary. Open Actions > Build Android APK > Run workflow. After a successful run, download VOXAlert-APK from Artifacts and unzip it. Install VOXAlert.apk on Android. This is a debug-signed APK, not a Play Store release. The build and live ticket detection have not been tested. Never commit Telegram credentials.
